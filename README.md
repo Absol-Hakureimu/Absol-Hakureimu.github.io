@@ -1,0 +1,1 @@
+# Absol-Hakureimu.github.io
